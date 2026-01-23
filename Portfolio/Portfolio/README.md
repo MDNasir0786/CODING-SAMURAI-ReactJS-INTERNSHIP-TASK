@@ -1,16 +1,49 @@
-# React + Vite
+# Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio website built using **React.js** as part of my ReactJS Developer Internship at **Coding Samurai**.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Responsive design for all screen sizes
+- Clean and modern UI
+- Section-based layout (Home, About, Experience, Portfolio, Contact)
+- Reusable React components
+- Social media integration
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3 / Tailwind CSS
+- React Icons
 
-## React Compiler
+## 📂 Folder Structure
+src/
+├── assets/
+├── components/
+├── pages/
+├── App.jsx
+└── main.jsx
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## ▶️ How to Run Locally
+1. Clone the repository
+2. Navigate to the Portfolio folder
+```bash
+cd Portfolio
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 Learning Outcome
+
+Strong understanding of React component architecture
+
+Hands-on experience with state and props
+
+Improved UI/UX structuring skills
+
+Real-world project workflow
+
+👤 Author
+
+Nasir Khan
+ReactJS Developer Intern
